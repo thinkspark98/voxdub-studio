@@ -7,3 +7,24 @@ dist/
 .pytest_cache/
 storage/*
 !storage/.gitkeep
+
+# Local AI model files
+models/
+
+# Local logs and accidental terminal files
+/0
+/tatus --short
+/voxdub-api.log
+
+# Local editor backups
+frontend/src/*.backup
+frontend/src/*.bak
+frontend/src/*.workspace-backup
+
+# Backup files
+*.backup
+*.bak
+*.workspace-backup
+
+# Archived backup files
+*.sarvam-backup
